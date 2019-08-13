@@ -1,4 +1,4 @@
-<style>
+`<style>
 .divcover {
     width:300px; height:300px; overflow: hidden;
 }
@@ -21,3 +21,5 @@ String b = "images/api30.jpg";%>
     <span class="divcover cover" style="background-image:url('<%=a%>');"> 
         
     </span>
+
+`
